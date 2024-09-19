@@ -10,6 +10,8 @@
 ![image](https://github.com/user-attachments/assets/a340d8fd-34fc-4a7b-9e1b-7a0894f9ddd1)
 
 ### Диаграмма классов
+![photo_2024-08-08_02-19-57](https://github.com/user-attachments/assets/312a3295-b91e-438d-98c8-9184b227818d)
+
 ### Диаграмма прецедентов использования
 ![image](https://github.com/user-attachments/assets/1e418e7b-b47b-48fb-950d-5c601048aefb)
 
