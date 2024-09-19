@@ -6,6 +6,9 @@
 
 Комиссарова А.С.
 ## Документация
+### Структура Git
+![image](https://github.com/user-attachments/assets/a340d8fd-34fc-4a7b-9e1b-7a0894f9ddd1)
+
 ### Диаграмма классов
 ### Диаграмма прецедентов использования
 ![image](https://github.com/user-attachments/assets/1e418e7b-b47b-48fb-950d-5c601048aefb)
