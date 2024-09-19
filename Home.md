@@ -14,6 +14,7 @@
 ![image](https://github.com/user-attachments/assets/1e418e7b-b47b-48fb-950d-5c601048aefb)
 
 ### Стратегия тестирования
+https://1drv.ms/x/s!ArK16lK7gqbQgxAZpVURQk9bPifO
 ## Ход работы
 ### 01.07 - 08.07
 1. Комиссарова Алена - Wiki, структура Git
