@@ -18,7 +18,7 @@
 ### Стратегия тестирования
 https://1drv.ms/x/c/d0a682bb52eab5b2/EbK16lK7gqYggNCQAQAAAAABWQyluXxJnSerNR9kSPlFgg?e=ahuf71
 
-###Спецификация требований
+### Спецификация требований
 [Спецификация требований.docx](https://github.com/user-attachments/files/17443346/default.docx)
 
 ## Ход работы
